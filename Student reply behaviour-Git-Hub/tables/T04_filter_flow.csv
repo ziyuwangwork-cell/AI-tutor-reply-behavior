@@ -1,0 +1,6 @@
+deployment,ai_replies,after_completion,no_earlier_question,episodes,students_with_episode,ai_users,flagged_offscreen_gt30s,episodes_excl_offscreen
+D1,427,35,0,392,87,94,18,374
+D2,538,38,2,498,84,90,31,467
+D3,190,4,0,186,48,49,21,165
+D4,252,4,0,248,83,86,14,234
+Total,1407,81,2,1324,302,319,84,1240

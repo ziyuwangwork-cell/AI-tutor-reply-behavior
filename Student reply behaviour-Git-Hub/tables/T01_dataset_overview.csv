@@ -1,0 +1,6 @@
+deployment,task,students,ai_users,ai_queries,ai_replies,chat_errors,events,event_types,mouse_move_share
+D1,Playlist,190,94,428,427,0,244546,34.0,0.719
+D2,Playlist,113,90,540,538,4,204059,34.0,0.736
+D3,Grade Book,70,49,190,190,0,97357,33.0,0.737
+D4,Grade Book,107,86,256,252,3,174785,34.0,0.754
+Total,,480,319,1414,1407,7,720747,,

@@ -1,0 +1,5 @@
+first_action,group,n,median_s,q1_s,q3_s,within_30s_pct,mann_whitney_p_vs_D1_D3
+edit,D1–D3,626,14.2,9.1,23.9,82.1,
+edit,D4,201,13.8,8.9,23.4,86.6,0.203
+requery,D1–D3,373,19.0,13.1,28.6,78.3,
+requery,D4,29,17.3,14.4,29.7,75.9,0.794

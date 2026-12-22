@@ -1,0 +1,11 @@
+check,outcome,n_D3,n_D4,D3_pct,D4_pct,diff_pp,ci_low,ci_high,fisher_p,fisher_p_text
+"Main analysis (60 s, all episodes)",edit60,186,248,55.9,81.9,25.9,15.7,35.3,,
+"Main analysis (60 s, all episodes)",passive_requery,186,248,35.5,11.7,-23.8,-32.9,-13.6,,
+30-s window,edit60,186,248,50.5,71.0,20.4,10.7,29.5,,
+90-s window,edit60,186,248,57.5,82.3,24.7,14.5,34.1,,
+Excluding off-screen > 30 s,edit60,165,234,54.5,82.1,27.5,16.3,37.8,,
+Excluding off-screen > 30 s,passive_requery,165,234,40.0,12.4,-27.6,-37.2,-16.4,,
+Excluding replies that arrived while the student was typing,edit60,184,224,56.0,80.4,24.4,13.9,33.6,,
+Excluding replies that arrived while the student was typing,passive_requery,184,224,35.3,12.9,-22.4,-31.4,-11.9,,
+First reply of each student only,edit60,48,83,47.9,86.7,38.8,22.9,54.6,3.7982821490580066e-06,< .001
+First reply of each student only,passive_requery,48,83,41.7,8.4,-33.2,-48.1,-18.1,1.1101041469198487e-05,< .001
