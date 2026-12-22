@@ -1,7 +1,0 @@
-group,outcome,n_episodes,pooled_no_effort_pct,pooled_effort_pct,pooled_diff_pp,within_diff_pp,within_ci_low,within_ci_high,within_p,within_students
-Playlist,Edit ≤ 60 s,722,51.6,66.7,15.1,-11.1,-18.9,-3.2,0.009,93
-Playlist,Passive re-query,722,38.9,26.7,-12.1,10.6,2.4,18.3,0.022,93
-D3,Edit ≤ 60 s,138,59.1,58.3,-0.8,-34.5,-52.6,-16.3,0.006,18
-D3,Passive re-query,138,36.4,30.6,-5.8,32.5,14.4,51.8,0.006,18
-D4,Edit ≤ 60 s,167,82.8,79.0,-3.8,-37.6,-55.3,-19.4,0.003,19
-D4,Passive re-query,167,10.3,13.8,3.4,38.9,21.1,57.0,0.002,19

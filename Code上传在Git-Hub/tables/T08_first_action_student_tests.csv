@@ -1,5 +1,0 @@
-outcome,comparison,mean_a_pct,mean_b_pct,n_a,n_b,U,p,r_rank_biserial,p_text
-first_edit,D3 vs D4,59.8,83.3,48,83,2848.0,1.246789979979077e-05,0.43,< .001
-first_edit,D1–D3 vs D4,57.8,83.3,219,83,13327.0,1.6203211219047802e-10,0.47,< .001
-first_requery,D3 vs D4,24.1,6.9,48,83,1275.0,5.239858257540466e-05,-0.36,< .001
-first_requery,D1–D3 vs D4,26.3,6.9,219,83,4900.5,5.834554868251184e-11,-0.46,< .001

@@ -1,9 +1,0 @@
-comparison,outcome,diff_pp,n_a,n_b,U,p,r_rank_biserial,p_text
-Playlist vs D3 (task changes),Edit ≤ 60 s,3.3,171.0,48.0,4338.0,0.5433829888861655,0.06,.543
-Playlist vs D3 (task changes),Run ≤ 60 s,11.4,171.0,48.0,4800.0,0.06875412946251525,0.17,.069
-Playlist vs D3 (task changes),Passive re-query,-3.7,171.0,48.0,3739.0,0.3354271875540167,-0.09,.335
-Playlist vs D3 (task changes),Task completed (Fisher exact),-45.4,,,,2.3834147870230675e-13,,< .001
-D3 vs D4 (intervention added),Edit ≤ 60 s,22.6,48.0,83.0,2833.5,1.433735563531307e-05,0.42,< .001
-D3 vs D4 (intervention added),Run ≤ 60 s,29.4,48.0,83.0,2854.5,2.110076844352833e-05,0.43,< .001
-D3 vs D4 (intervention added),Passive re-query,-17.4,48.0,83.0,1260.5,4.649216056777773e-05,-0.37,< .001
-D3 vs D4 (intervention added),Task completed (Fisher exact),7.7,,,,0.3512596923622832,,.351

@@ -1,7 +1,0 @@
-scope,outcome,pooled_dependent_pct,pooled_guided_pct,n_students,diff_pp,ci_low,ci_high,wilcoxon_p
-Playlist (D1+D2),Edit ≤ 60 s,56.1,58.6,107,-5.0,-13.6,3.2,0.386
-Playlist (D1+D2),Run ≤ 60 s,33.2,34.7,107,0.2,-7.0,7.4,0.873
-Playlist (D1+D2),Passive re-query,35.6,34.7,107,6.5,-1.7,14.9,0.212
-D3 (labels not validated),Edit ≤ 60 s,52.6,58.3,29,-9.4,-27.5,7.9,0.321
-D3 (labels not validated),Run ≤ 60 s,39.7,46.3,29,1.4,-14.8,16.8,0.917
-D3 (labels not validated),Passive re-query,38.5,33.3,29,14.8,-3.3,34.4,0.163
