@@ -1,0 +1,45 @@
+issue,deployment,found,action
+Missing or non-numeric timestamp,D1,0,none needed
+Event type not in logging schema,D1,0,none needed
+Student ID not a numeric string,D1,0,IDs kept as strings; uid = deployment + ID
+Students whose events are out of time order,D1,0,sort every student's events by timestamp
+"Exact duplicate events (same time, type, payload)",D1,690 ({'TERMINAL_OUTPUT': 690}),"drop duplicates; none are edit, run, query or reply events, so no indicator changes"
+AI query with no reply before the next query,D1,1,no episode (episodes start at a reply); see CHAT_ERROR count in T01
+AI reply with no earlier query,D1,0,"exclude: logging glitch, the reply cannot be tied to a question"
+Empty AI reply text,D1,0,none needed
+Label rows with no matching query in telemetry,D1,0,none needed
+Queries with a missing label,D1,0,"treated as unknown, left out of question-type comparisons only"
+Labels human-validated,D1,yes (paper),main question-type test uses D1+D2; D3 reported as a check only
+Missing or non-numeric timestamp,D2,0,none needed
+Event type not in logging schema,D2,0,none needed
+Student ID not a numeric string,D2,0,IDs kept as strings; uid = deployment + ID
+Students whose events are out of time order,D2,1,sort every student's events by timestamp
+"Exact duplicate events (same time, type, payload)",D2,"446 ({'TERMINAL_OUTPUT': 443, 'TAB_STATE': 2, 'MOUSE_CLICK': 1})","drop duplicates; none are edit, run, query or reply events, so no indicator changes"
+AI query with no reply before the next query,D2,4,no episode (episodes start at a reply); see CHAT_ERROR count in T01
+AI reply with no earlier query,D2,2,"exclude: logging glitch, the reply cannot be tied to a question"
+Empty AI reply text,D2,0,none needed
+Label rows with no matching query in telemetry,D2,0,none needed
+Queries with a missing label,D2,4,"treated as unknown, left out of question-type comparisons only"
+Labels human-validated,D2,yes (paper),main question-type test uses D1+D2; D3 reported as a check only
+Missing or non-numeric timestamp,D3,0,none needed
+Event type not in logging schema,D3,0,none needed
+Student ID not a numeric string,D3,0,IDs kept as strings; uid = deployment + ID
+Students whose events are out of time order,D3,0,sort every student's events by timestamp
+"Exact duplicate events (same time, type, payload)",D3,7 ({'TERMINAL_OUTPUT': 7}),"drop duplicates; none are edit, run, query or reply events, so no indicator changes"
+AI query with no reply before the next query,D3,0,no episode (episodes start at a reply); see CHAT_ERROR count in T01
+AI reply with no earlier query,D3,0,"exclude: logging glitch, the reply cannot be tied to a question"
+Empty AI reply text,D3,0,none needed
+Label rows with no matching query in telemetry,D3,0,none needed
+Queries with a missing label,D3,0,"treated as unknown, left out of question-type comparisons only"
+Labels human-validated,D3,no (model labels only),main question-type test uses D1+D2; D3 reported as a check only
+Missing or non-numeric timestamp,D4,0,none needed
+Event type not in logging schema,D4,0,none needed
+Student ID not a numeric string,D4,0,IDs kept as strings; uid = deployment + ID
+Students whose events are out of time order,D4,0,sort every student's events by timestamp
+"Exact duplicate events (same time, type, payload)",D4,4 ({'TERMINAL_OUTPUT': 4}),"drop duplicates; none are edit, run, query or reply events, so no indicator changes"
+AI query with no reply before the next query,D4,4,no episode (episodes start at a reply); see CHAT_ERROR count in T01
+AI reply with no earlier query,D4,0,"exclude: logging glitch, the reply cannot be tied to a question"
+Empty AI reply text,D4,0,none needed
+Guided/dependent labels available,D4,no label file,D4 left out of question-type analysis
+Name field present in raw records,all,"yes, in every record","dropped on loading, never used"
+Same student ID in two deployments,all,2,IDs combined with deployment code (uid) to be safe

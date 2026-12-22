@@ -1,0 +1,8 @@
+indicator,column,definition,why it matters for RQ1,limitation
+Edit ≤ 60 s,edit60,"1 if the first code edit (typing, deleting, pasting, undo/redo, indent) came within 60 s of the reply and before the next question; else 0",Did the reply send the student back to the code?,An edit says nothing about whether the change was correct or used the advice
+Run ≤ 60 s,run60,1 if the student clicked Run Tests within 60 s of the reply; else 0,Did the student test the code after reading the reply?,A run can also be a habit or a check unrelated to the reply
+Passive re-query,passive_requery,1 if the next question was sent with no edit and no run since the reply; else 0 (no time limit),"Asking again without trying anything: the paper's Passive profile, at reply level",A quick follow-up can also be a legitimate clarification
+First action (W s),first_action_W,"Whichever of edit, run or next question came first within W s (W = 30, 60, 90); 'none' if nothing; 'ended_early' if the session ended before W",What the student did first with the reply,Only the order of observable events is known
+Latency to first edit / run / question,lat_*_s,Seconds from the reply to that event; empty if it did not happen within the episode,How fast the student decided what to do,Reading time and thinking time cannot be separated
+Effort before asking,pre_effort,1 if the student edited or ran code between the previous reply (or session start) and this question,Did the student try before asking?,"Counts any activity, not productive activity"
+Off-screen > 30 s,offscreen_gt30,1 if the browser tab was hidden for more than 30 s in the first 90 s of the episode,Flags episodes where the student may have left; used for a robustness check,A visible tab does not prove the student was paying attention
